@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechFix Solutions | IT Support & Computer Repairs</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">TechFix Solutions</div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="networking.html">Networking</a></li>
+        <li><a href="support.html">ITSupport</a></li>
+        <li><a href="Feedback.html">Feedback</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-text">
+      <h1>Reliable IT Solutions</h1>
+      <p>Computer repair, networking & professional IT support</p>
+    </div>
+  </header>
+
+  <!-- SHOWCASE -->
+  <section class="showcase">
+    <div class="image-container">
+      <img src="a.webp" alt="Tech Showcase">
+      <div class="image-caption">
+        <h2>Fast & Reliable IT Services</h2>
+        <p>We solve hardware, software, and network problems efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDER -->
+  <section class="model-slider-section">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="slider-container">
+      <div class="slider">
+
+        <div class="slide"><img src="a.webp"><div class="caption">Computer Repair</div></div>
+        <div class="slide"><img src="b.webp"><div class="caption">Network Setup</div></div>
+        <div class="slide"><img src="c.webp"><div class="caption">IT Support</div></div>
+        <div class="slide"><img src="d.webp"><div class="caption">Cybersecurity</div></div>
+        <div class="slide"><img src="e.webp"><div class="caption">System Maintenance</div></div>
+        <div class="slide"><img src="f.webp"><div class="caption">Data Recovery</div></div>
+        <div class="slide"><img src="g.webp"><div class="caption">Server Setup</div></div>
+        <div class="slide"><img src="h.webp"><div class="caption">Cloud Services</div></div>
+        <div class="slide"><img src="i.webp"><div class="caption">Software Installation</div></div>
+        <div class="slide"><img src="j.webp"><div class="caption">Hardware Upgrade</div></div>
+        <div class="slide"><img src="k.webp"><div class="caption">Network Security</div></div>
+        <div class="slide"><img src="l.webp"><div class="caption">Troubleshooting</div></div>
+        <div class="slide"><img src="m.webp"><div class="caption">Optimization</div></div>
+        <div class="slide"><img src="n.webp"><div class="caption">IT Consultation</div></div>
+        <div class="slide"><img src="o.webp"><div class="caption">Full IT Solutions</div></div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="luxury-feature reveal-on-scroll">
+    <h2>Smart IT Solutions</h2>
+    <p>
+      TechFix Solutions provides reliable computer repair, networking, and IT support services
+      for individuals and businesses.
+    </p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="luxury-feature reveal-on-scroll">
+    <h2>We Keep You Connected</h2>
+    <p>
+      From small offices to large networks, we ensure your systems stay secure, fast, and reliable.
+    </p>
+  </section>
+
+  <!-- INFO CARDS -->
+  <section class="glass-section">
+
+    <div class="glass-card">
+      <h3>Our Mission</h3>
+      <p>
+        To deliver fast, affordable, and reliable IT solutions that improve productivity.
+      </p>
+    </div>
+
+    <div class="glass-card">
+      <h3>Our Vision</h3>
+      <p>
+        To become a leading IT support provider through innovation and customer trust.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SCROLL ANIMATION -->
+  <script>
+    const reveals = document.querySelectorAll(".reveal-on-scroll");
+
+    const revealOnScroll = () => {
+      const trigger = window.innerHeight * 0.85;
+
+      reveals.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+
+        if (top < trigger) {
+          el.classList.add("revealed");
+        }
+      });
+    };
+
+    window.addEventListener("scroll", revealOnScroll);
+    window.addEventListener("load", revealOnScroll);
+  </script>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-flex">
+
+      <p>&copy; 2026 TechFix Solutions. All rights reserved.</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
